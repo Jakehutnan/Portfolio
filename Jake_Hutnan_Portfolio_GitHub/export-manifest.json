@@ -1,0 +1,70 @@
+{
+  "content_revision": 21,
+  "media_files": [
+    {
+      "file": "media/ed74b660-1277-483f-847d-d85646f710d3.webp",
+      "bytes": 59728,
+      "sha256": "059541c017c8fb41e257b514176b9d7aef85808a2bedf91d100b456c417b014a"
+    },
+    {
+      "file": "media/ef94eb2d-9712-412a-80bb-7f33fd47fa3d.png",
+      "bytes": 719797,
+      "sha256": "588ed174fb95a0cce81beaed6f60c8b81ac3d7c4fab4306ccaaf5145e1fac7ac"
+    },
+    {
+      "file": "media/c8f932e0-90dd-4f59-9e99-ba9ae755099e.jpg",
+      "bytes": 165072,
+      "sha256": "5e0872f824b0c9fda3ad2aec9cb75f366c1c48c233384e28709f85cc3bda7e3f"
+    },
+    {
+      "file": "media/rsx-workshop.webp",
+      "bytes": 59728,
+      "sha256": "059541c017c8fb41e257b514176b9d7aef85808a2bedf91d100b456c417b014a"
+    },
+    {
+      "file": "media/rsx-arm.webp",
+      "bytes": 15270,
+      "sha256": "f40f4aec6e484d15837c28e6912444167928310dace89ec58a75fcf100b42efb"
+    },
+    {
+      "file": "media/4d781ffb-968f-4cac-97fb-3925fa6b6a4f.png",
+      "bytes": 243943,
+      "sha256": "adc6812c9e65e9761cbbd7b956b2a54816dfb3cbe78f9e778ff36f2ace5ad002"
+    },
+    {
+      "file": "media/7cd5c953-d4b2-4bdf-8ac3-66b0fdc70adb.jpg",
+      "bytes": 1767632,
+      "sha256": "8f9ecf545541e87180422e669aec24bcd871478fddef96b49289083f10a2ae34"
+    },
+    {
+      "file": "media/6fd47fb4-0815-4f00-b56c-6fcded1f6fae.jpg",
+      "bytes": 175701,
+      "sha256": "ab75d96d89d93b3785e60f0cec1d891d71a39073f13cb79837323ea3afd2beca"
+    },
+    {
+      "file": "media/66115d07-94d5-471d-8b58-f29e93df8a00.mp4",
+      "bytes": 21341129,
+      "sha256": "ca901ca33cd6755f7a3a623c861ad003920d746d96e9855b329c24a47a9c54e2"
+    },
+    {
+      "file": "media/38ea16d5-10a0-4ea3-94fa-429f46686b83.jpg",
+      "bytes": 167188,
+      "sha256": "63c18d86304df621dbae85bd4ef51fc958ed7d5852f9f487378d1aeffaef1565"
+    },
+    {
+      "file": "media/eed1f0ad-5581-46af-afaa-4a34cd98a0a2.png",
+      "bytes": 453859,
+      "sha256": "587f72ea2b4402e7b695defc823f252bffd4b9acec9fa9fa2aee8590d8d7faef"
+    },
+    {
+      "file": "media/dd3ba513-91de-4a8e-bca0-ef1202dcfc11.png",
+      "bytes": 571998,
+      "sha256": "3bc9a7019d5376b9db5c35a245dbd11aa1cc84f92afbd5f821569ebc1305c3d2"
+    },
+    {
+      "file": "media/7ca1aec2-c7e8-4d9c-bd3f-8f061d69636b.mp4",
+      "bytes": 12968749,
+      "sha256": "7a484adbbf0858b8e5e10b959e3fea15772af7ed78acf39d8f011895d58c2348"
+    }
+  ]
+}
